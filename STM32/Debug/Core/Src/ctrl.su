@@ -1,0 +1,9 @@
+../Core/Src/ctrl.c:42:13:StateReset	4	static
+../Core/Src/ctrl.c:49:6:Ctrl_Init	8	static
+../Core/Src/ctrl.c:63:6:Ctrl_RequestStart	4	static
+../Core/Src/ctrl.c:64:9:Ctrl_IsRunning	4	static
+../Core/Src/ctrl.c:66:14:RefProfile	16	static
+../Core/Src/ctrl.c:74:13:PushSample	32	static,ignoring_inline_asm
+../Core/Src/ctrl.c:89:6:Ctrl_Step	64	static
+../Core/Src/ctrl.c:147:9:Ctrl_PopSample	24	static,ignoring_inline_asm
+../Core/Src/ctrl.c:156:6:Ctrl_GetStats	24	static

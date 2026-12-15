@@ -1,0 +1,2 @@
+../Core/Src/telemetry.c:21:16:UsbTxReady	3
+../Core/Src/telemetry.c:29:6:Telemetry_Poll	17
